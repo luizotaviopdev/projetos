@@ -1,0 +1,135 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+body {
+    width: 100dvw;
+    height: 100dvh;
+    background-color: rgb(180, 180, 180);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider {
+    width: 256px;
+    height: 222px;
+    overflow: hidden;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+input[type='radio'] {
+    display: none;
+}
+
+.slides {
+    width: 400%;
+    display: flex;
+    flex-shrink: 0;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    width: 25%;
+    height: 100%;
+}
+
+.slides img {
+    width: 100%;
+    height: 100%;
+}
+
+.manual-nav {
+    width: 256px;
+    margin-top: -50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.manual-btn {
+    z-index: 2;
+    padding: 5px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    transition: background-color 0.15s;
+}
+
+.manual-btn:not(:last-child) {
+    margin-right: 14px;
+}
+
+.manual-btn:hover {
+    background-color: rgb(221, 221, 221);
+}
+
+#radio1:checked ~ .slides {
+    transform: translateX(0);
+}
+
+#radio2:checked ~ .slides {
+    transform: translateX(-25%);
+}
+
+#radio3:checked ~ .slides {
+    transform: translateX(-50%);
+}
+
+#radio4:checked ~ .slides {
+    transform: translateX(-75%);
+}
+
+#radio1-after:checked ~ .slides {
+    transform: translateX(0);
+}
+
+#radio2-after:checked ~ .slides {
+    transform: translateX(-25%);
+}
+
+#radio3-after:checked ~ .slides {
+    transform: translateX(-50%);
+}
+
+#radio4-after:checked ~ .slides {
+    transform: translateX(-75%);
+}
+
+.auto-nav {
+    width: 256px;
+    margin-top: -50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auto-btn {
+    z-index: 1;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.auto-btn:not(:last-child) {
+    margin-right: 14px;
+}
+
+#radio1:checked ~ .auto-nav .auto-btn1 {
+    background-color: white;
+}
+
+#radio2:checked ~ .auto-nav .auto-btn2 {
+    background-color: white;
+}
+
+#radio3:checked ~ .auto-nav .auto-btn3 {
+    background-color: white;
+}
+
+#radio4:checked ~ .auto-nav .auto-btn4 {
+    background-color: white;
+}

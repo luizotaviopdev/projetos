@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoKenPo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game">
+        <div id="player">
+            <img src="imgs/pedra.png" alt="">
+        </div>
+        <div id="adversario">
+            <img src="imgs/pedra.png" alt="">
+        </div>
+        <div id="escolha">
+            <div id="saida">
+                Escolha
+            </div>
+            <div class="imgs" id="pedra" onclick="jogar(this.id)">
+                <img src="imgs/pedra.png" alt="">
+            </div>
+            <div class="imgs" id="papel" onclick="jogar(this.id)">
+                <img src="imgs/papel.png" alt="">
+            </div>
+            <div class="imgs" id="tesoura" onclick="jogar(this.id)">
+                <img src="imgs/tesoura.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>carrossel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="slider">
+
+        <input type="radio" name="radio-btn-after" id="radio1-after" checked>
+        <input type="radio" name="radio-btn-adter" id="radio2-after">
+        <input type="radio" name="radio-btn-after" id="radio3-after">
+        <input type="radio" name="radio-btn-after" id="radio4-after">
+
+        <div class="slides">
+
+            <div class="slide">
+                <img src="imgs/ico branco.ico" alt="">
+            </div>
+            <div class="slide">
+                <img src="imgs/ico preto.ico" alt="">
+            </div>
+            <div class="slide">
+                <img src="imgs/ico branco.ico" alt="">
+            </div>
+            <div class="slide">
+                <img src="imgs/ico preto.ico" alt="">
+            </div>
+
+        </div>
+
+        <div style="display: none;" class="manual-nav">
+
+            <label for="radio1-after" class="manual-btn"></label>
+            <label for="radio2-after" class="manual-btn"></label>
+            <label for="radio3-after" class="manual-btn"></label>
+            <label for="radio4-after" class="manual-btn"></label>
+
+        </div>
+
+    </div>
+    
+    <div class="slider">
+
+        <input type="radio" name="radio-btn" id="radio1" checked>
+        <input type="radio" name="radio-btn" id="radio2">
+        <input type="radio" name="radio-btn" id="radio3">
+        <input type="radio" name="radio-btn" id="radio4">
+
+        <div class="slides">
+
+            <div class="slide">
+                <img src="imgs/ico branco.ico" alt="">
+            </div>
+            <div class="slide">
+                <img src="imgs/ico preto.ico" alt="">
+            </div>
+            <div class="slide">
+                <img src="imgs/ico branco.ico" alt="">
+            </div>
+            <div class="slide">
+                <img src="imgs/ico preto.ico" alt="">
+            </div>
+
+        </div>
+
+        <div class="manual-nav">
+
+            <label for="radio1" class="manual-btn"></label>
+            <label for="radio2" class="manual-btn"></label>
+            <label for="radio3" class="manual-btn"></label>
+            <label for="radio4" class="manual-btn"></label>
+
+        </div>
+
+        <div class="auto-nav">
+
+            <div class="auto-btn auto-btn1"></div>
+            <div class="auto-btn auto-btn2"></div>
+            <div class="auto-btn auto-btn3"></div>
+            <div class="auto-btn auto-btn4"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

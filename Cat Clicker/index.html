@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Clicker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imgs/961585.png" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <div class="game">
+
+            <div class="cat">
+
+                <div class="meow-factory">
+                    <p>Fábrica-Meow</p>
+                </div>
+                <div class="meows">
+                    <p>0 Meows</p>
+                </div>
+                <div class="second">
+                    <p>Por segundo: 0</p>
+                </div>
+                <div onclick="clique()" class="cat-clicker">
+                    <img  src="imgs/gato.png" alt="Clique para ganhar MEOWS!!!">
+                </div>
+
+            </div>
+
+            <div class="itens-display">
+
+                <div class="item-displayed">
+
+                </div>
+                <div class="item-displayed">
+
+                </div>
+                <div class="item-displayed">
+
+                </div>
+
+            </div>
+            <div class="upgrades">
+
+                <h1 class="upgrade-title">Melhorias</h1>
+
+                <div onclick="comprarupgrade(0)" class="upgrade upgrade-0">
+                    <div class="upgrade-name upgrade-name-0">
+
+                    </div>
+                </div>
+                <div onclick="comprarupgrade(1)" class="upgrade upgrade-1">
+                    <div class="upgrade-name upgrade-name-1">
+
+                    </div>
+                </div>
+                <div onclick="comprarupgrade(2)" class="upgrade upgrade-2">
+                    <div class="upgrade-name upgrade-name-2">
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="shop">
+
+                <h1 class="shop-title">Loja</h1>
+
+                <div onclick="compraritem(0)" class="shop-item shop-item-0">
+                    <div class="item-img item-img-0">
+                        <img src="imgs/cozycat.png" alt="">
+                    </div>
+                    <div class="item-name item-name-0">
+                        <p>Gato Preguiçoso</p>
+                    </div>
+                    <div class="item-quantity item-quantity-0">
+                        0
+                    </div>
+                    <div class="item-value item-value-0">
+                        10
+                    </div>
+
+                </div>
+
+                <div onclick="compraritem(1)" class="shop-item shop-item-1">
+                    <div class="item-img item-img-1">
+                        <img src="imgs/catarmy.png" alt="">
+                    </div>
+                    <div class="item-name item-name-1">
+                        <p>Exército de Gatos
+                    </div>
+                    <div class="item-quantity item-quantity-1">
+                        0
+                    </div>
+                    <div class="item-value item-value-1">
+                        100
+                    </div>
+
+                </div>
+
+                <div onclick="compraritem(2)" class="shop-item shop-item-2">
+                    <div class="item-img item-img-2">
+                        <img src="imgs/nyancat.png" alt="">
+                    </div>
+                    <div class="item-name item-name-2">
+                        <p>Nyan Cat</p>
+                    </div>
+                    <div class="item-quantity item-quantity-2">
+                        0
+                    </div>
+                    <div class="item-value item-value-2">
+                        700
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </main>
+
+    <script defer src="scripts.js"></script>
+</body>
+
+</html>
+

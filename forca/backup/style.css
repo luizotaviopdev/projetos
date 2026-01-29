@@ -1,0 +1,107 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scrollbar-width: none;
+}
+
+body {
+    width: 100dvw;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(imgs/background.png) no-repeat;
+    background-size: cover;
+}
+
+.main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.forca {
+    margin-bottom: 100px;
+}
+
+.forca>img {
+    width: 300px;
+}
+
+.resposta {
+    position: absolute;
+    transition: ease-out 0.6s;
+    margin-top: 160px;
+    margin-bottom: 30px;
+}
+
+.entrada {
+    display: flex;
+    
+}
+
+.caixa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    width: 54px;
+    height: 64px;
+    background-color: white;
+    border: 2px solid black;
+}
+
+.caixa:not(:last-child) {
+    margin-right: 5px;
+}
+
+.teclado {
+    display: grid;
+    gap: 4px;
+}
+
+.linha1 {
+    display: flex;
+    gap: 4px;
+}
+
+.linha2 {
+    display: flex;
+    gap: 4px;
+    margin-left: 26px;
+}
+
+.linha3 {
+    display: flex;
+    gap: 4px;
+    margin-left: 80px;
+}
+
+.tecla {
+    width: 50px;
+    padding: 14px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 6px;
+    background-color: whitesmoke;
+    font-size: 22px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.tecla:hover {
+    background-color: rgb(230, 227, 227);
+}
+
+input[type="checkbox"]:checked+label {
+    background-color: rgb(201, 200, 200);
+    cursor: no-drop;
+}
+
+input[type="checkbox"] {
+    display: none;
+}

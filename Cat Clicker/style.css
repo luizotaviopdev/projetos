@@ -1,0 +1,160 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+}
+
+.game {
+    gap: clamp(4px, 0.6vw, 20px);
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 25% auto clamp(280px, 30vw, 2000px);
+    grid-template-rows: clamp(160px, 30vh, 1300px) auto;
+}
+
+.cat {
+    grid-area: 1 / 1 / 3 / span 1;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    background-color: rgb(70, 32, 17);
+}
+
+.meow-factory {
+    margin-top: clamp(10px, 3.2vh, 260px);
+    font-size: clamp(16px, 1.8vw, 140px);
+}
+
+.meows {
+    margin-top: clamp(10px, 3vh, 170px);
+    font-size: clamp(18px, 2.4vw, 190px);
+}
+
+.second {
+    font-size: clamp(14px, 1.2vw, 100px);
+}
+
+.meow-factory,
+.meows,
+.second {
+    width: 100%;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.36) 50%, rgba(255, 255, 255, 0.07) 100%);
+    text-align: center;
+}
+
+.cat-clicker {
+    margin: auto;
+    cursor: pointer;
+    transform: translateY(-20px);
+}
+
+.cat-clicker>img {
+    margin: auto;
+    width: clamp(130px, 16vw, 1000px);
+}
+
+.itens-display {
+    grid-area: 1 / 2 / 3 / 3;
+    background-color: red;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: clamp(4px, 1vh, 46px);
+}
+
+.item-displayed {
+    width: 100%;
+    height: clamp(70px, 14vh, 600px);
+    background-color: black;
+}
+
+.upgrades {
+    background-color: blue;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(clamp(32px, 2.8vw, 200px), 1fr));
+    align-content: flex-start;
+    align-items: flex-start;
+    overflow: auto;
+}
+
+.upgrade-title {
+    justify-self: center;
+    align-self: center;
+    font-size: clamp(24px, 2.4vw, 210px);
+    margin-top: clamp(12px, 1.6vw, 100px);
+    margin-bottom: clamp(14px, 1.2vw, 100px);
+    grid-area: 1 / 1 / 2 / -1;
+}
+
+.upgrade {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background-color: black;
+    border: clamp(2px, 0.18vw, 8px) solid white;
+    cursor: pointer;
+}
+
+.shop {
+    background-color: yellow;
+    display: flex;
+    gap: clamp(3px, 1vh, 36px);
+    flex-flow: column nowrap;
+    align-items: center;
+    overflow: auto;
+}
+
+.shop-title {
+    font-size: clamp(24px, 2.4vw, 210px);
+    align-self: center;
+}
+
+.shop-item {
+    width: 100%;
+    height: clamp(70px, 6vw, 500px);
+    background-color: rgb(255, 0, 0);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: repeat(3, 33%);
+    cursor: pointer;
+}
+
+.item-img {
+    grid-area: 1 / 1 / -1 / span 1;
+}
+
+.item-img>img {
+    height: 100%;
+}
+
+.item-name {
+    font-size: clamp(20px, 1.8vw, 140px);
+    margin-top: clamp(6px, 1.2vh, 50px);
+    margin-left: clamp(6px, 0.6vw, 50px);
+}
+
+.item-value {
+    font-size: clamp(16px, 1.4vw, 110px);
+    grid-area: 3 / 2 / 4 / span 1;
+    align-self: flex-end;
+    margin-left: clamp(6px, 0.6vw, 50px);
+    margin-bottom: clamp(4px, 1vh, 40px);
+}
+
+.item-quantity {
+    font-size: clamp(16px, 2vw, 200px);
+    grid-area: 2 / -2 / 3 / -1;
+    justify-self: flex-end;
+    margin-right: clamp(6px, 2vw, 120px);
+}

@@ -1,0 +1,230 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-size: 1em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    height: 100dvh;
+    width: 100dvw;
+    background-color: #f3e8e5;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: 72px auto 50px;
+}
+
+header {
+    grid-area: 1 / 1 / 2 / -1;
+    display: flex;
+    align-items: center;
+    background-color: #F1F1F4;
+}
+
+header>a {
+    text-decoration: none;
+    margin: 0px 30px;
+}
+
+header>a>h1 {
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #5a2e1d;
+}
+
+header>nav#centro {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header>nav#redes {
+    margin-left: auto;
+}
+
+header>nav>ul {
+    display: flex;
+}
+
+header>nav>ul>li {
+    list-style-type: none;
+    font-size: 22px;
+    height: 32px;
+    font-weight: 560;
+    margin: 0px 10px;
+}
+
+header>nav>ul>li>a {
+    text-decoration: none;
+    color: #5a2e1d;
+}
+
+header>nav>ul>li>a>img {
+    width: 32px;
+}
+
+main {
+    grid-area: 2 / 1 / -2 / -1;
+    display: flex;
+    justify-content: center;
+}
+
+main>#section-01 {
+    display: flex;
+    max-width: 960px;
+}
+
+main>#section-01>.slider {
+    max-width: 480px;
+    max-height: 720px;
+    overflow: hidden;
+}
+
+main>#section-01>.slider>input {
+    display: none;
+}
+
+main>#section-01>.slider>#slides {
+    transition: transform 0.6s ease-in-out;
+    display: flex;
+    width: 400%;
+}
+
+main>#section-01>.slider>#slides>.slide {
+    width: 25%;
+}
+
+main>#section-01>.slider>#slides>.slide>img {
+    width: 100%;
+}
+
+main>#section-01>.slider>.manual-nav {
+    max-width: 480px;
+    display: flex;
+    margin-top: -60px;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+main>#section-01>.slider>.manual-nav>label {
+    height: 4px;
+    width: 60px;
+    border-radius: 15%;
+    border: 2px solid #d4d4d483;
+    cursor: pointer;
+    z-index: 1;
+    transition: background-color 0.3s;
+}
+
+main>#section-01>.slider>.manual-nav>label:not(:last-child) {
+    margin-right: 26px;
+}
+
+main>#section-01>.slider>.manual-nav>label:hover {
+    background-color: #ffffff91;
+}
+
+main>#section-01>.slider>#slider-btn1:checked~#slides {
+    transform: translateX(0);
+}
+
+main>#section-01>.slider>#slider-btn2:checked~#slides {
+    transform: translateX(-25%);
+}
+
+main>#section-01>.slider>#slider-btn3:checked~#slides {
+    transform: translateX(-50%);
+}
+
+main>#section-01>.slider>#slider-btn4:checked~#slides {
+    transform: translateX(-75%);
+}
+
+main>#section-01>.slider>.auto-nav {
+    max-width: 480px;
+    display: flex;
+    margin-top: -4px;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+}
+
+main>#section-01>.slider>.auto-nav>.auto-btn {
+    height: 4px;
+    width: 60px;
+    border-radius: 15%;
+    border: 2px solid #d4d4d442;
+    cursor: pointer;
+    z-index: 0;
+    transition: background-color 0.3s;
+}
+
+main>#section-01>.slider>.auto-nav>.auto-btn:not(:last-child) {
+    margin-right: 26px;
+}
+
+#slider-btn1:checked~.manual-nav~.auto-nav>.auto-btn1 {
+    border-color: white;
+}
+
+#slider-btn2:checked~.manual-nav~.auto-nav>.auto-btn2 {
+    border-color: white;
+}
+
+#slider-btn3:checked~.manual-nav~.auto-nav>.auto-btn3 {
+    border-color: white;
+}
+
+#slider-btn4:checked~.manual-nav~.auto-nav>.auto-btn4 {
+    border-color: white;
+}
+
+main>#section-01>#bem-vindo {
+    max-width: 480px;
+    height: 720px;
+    display: flex;
+    background-color: #572819;
+    justify-content: center;
+    align-items: center;
+}
+
+main>#section-01>#bem-vindo>#confeitaria {
+    text-align: center;
+}
+
+main>#section-01>#bem-vindo>#confeitaria>h2 {
+    margin-bottom: 10px;
+    color: #F1E8EB;
+    font-size: 26px;
+    font-weight: 360;
+    letter-spacing: 4px;
+}
+
+main>#section-01>#bem-vindo>#confeitaria>h3 {
+    color: #F1E8EB;
+    margin: 0 10px 20px 10px;
+    font-size: 36px;
+}
+
+main>#section-01>#bem-vindo>#confeitaria>#escolher_um_bolo {
+    background-color: #FFB20F;
+    color: #000000;
+    padding: 14px;
+    font-size: 22px;
+    border: 0;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+main>#section-01>#bem-vindo>#confeitaria>#escolher_um_bolo:hover {
+    background-color: #e29c00;
+    transform: scale(1.05);
+}
+
+footer {
+    grid-area: -2 / 1 / -1 / -1;
+    height: 50px;
+}

@@ -1,0 +1,78 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100dvw;
+    height: 100dvh;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider {
+    width: 256px;
+    height: 222px;
+    overflow: hidden;
+    background-color: rgb(39, 158, 158);
+}
+
+.slides {
+    width: 400%;
+    height: 222px;
+    display: flex;
+}
+
+div input {
+    display: none;
+}
+
+.slide {
+    width: 25%;
+    position: relative;
+}
+
+.manual-navigation {
+    width: 256px;
+    margin-top: -30px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn {
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.manual-btn:not(:last-child) {
+    margin-right: 20px;
+}
+
+.manual-btn:hover {
+    background-color: white;
+}
+
+#radio1:checked ~ :first{
+    margin-left: 0;
+}
+
+#radio2:checked {
+    margin-left: 25%;
+}
+#radio3:checked {
+    margin-left: 50%;
+}
+#radio4:checked {
+    margin-left: 75%;
+}
+
+
+
+
