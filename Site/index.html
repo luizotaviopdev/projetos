@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="portrait">
+                <img class="photo" src="imgs/8165f32eb0fcac3fb9ba2026d48bc829.png" alt="pessoa numa sala mal iluminada">
+            </div>
+            <section class="infos">
+                <h1 class="name">Clara Bliss</h1>
+                <p class="id">@clarabliss <span class="material-symbols-outlined">
+                        content_copy
+                    </span></p>
+                <div class="content">
+                    <div class="content-item content-item1">
+                        <p>lvl. 21</p>
+                    </div>
+                    <div class="content-item content-item2">
+                        <p>0</p>
+                    </div>
+                    <div class="content-item content-item3">
+                        <p>0</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <section class="robots">
+            <div class="visitors">
+                <div class="visitorsnumber">
+                    <strong>2K</strong>
+                </div>
+                <p>
+                    Visitors
+                </p>
+            </div>
+            <div class="verticalbar"></div>
+            <div class="following">
+                <div class="followingnumber">
+                    <strong>1K</strong>
+                </div>
+                <p>
+                    Following
+                </p>
+            </div>
+            <div class="verticalbar"></div>
+            <div class="followers">
+                <div class="followersnumber">
+                    <strong>10K</strong>
+                </div>
+                <p>
+                    Followers
+                </p>
+            </div>
+        </section>
+        <section class="highlights">
+            <div class="highlight highlight1"><img src="imgs/destaques/destaque (1).png" alt="">
+                <div class="highlightname">
+                    <p>Viagens</p>
+                </div>
+            </div>
+            <div class="highlight highlight2"><img src="imgs/destaques/destaque (2).png" alt="">
+                <div class="highlightname">
+                    <p>Foco</p>
+                </div>
+            </div>
+            <div class="highlight highlight3"><img src="imgs/destaques/destaque (3).png" alt="">
+                <div class="highlightname">
+                    <p>Fotos</p>
+                </div>
+            </div>
+
+        </section>
+    </header>
+
+    <br>
+
+    <main>
+        <div class="principal">
+            <input type="radio" name="main" id="grid-btn" checked>
+            <input type="radio" name="main" id="bookmark-btn">
+            <input type="radio" name="main" id="mention-btn">
+            <div class="buttons">
+                <section class="principal-item grid">
+                    <label for="grid-btn">
+                        <span class="material-symbols-outlined grid-symbol">
+                            grid_on
+                        </span>
+                    </label>
+                </section>
+
+                <section class="principal-item bookmarks">
+                    <label for="bookmark-btn">
+                        <span class="material-symbols-outlined bookmark-symbol">
+                            bookmark
+                        </span>
+                    </label>
+                </section>
+
+                <section class="principal-item mentions">
+                    <label for="mention-btn">
+                        <span class="material-symbols-outlined mentions-symbol">
+                            account_box
+                        </span>
+                    </label>
+
+                </section>
+            </div>
+
+            <div class="slidebar">
+                <div class="slidepoint"></div>
+            </div>
+            <div class="feeds">
+                <div class="feed feed-grid">
+                    <div class="feedbox">
+                        <img src="imgs/feeds/galaxy/feed (1).jpg" alt="">
+                    </div>
+                    <div class="feedbox">
+                        <img src="imgs/feeds/galaxy/feed (2).jpg" alt="">
+                    </div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (3).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (4).jpg" alt=""></div>
+                </div>
+                <div class="feed feed-bookmark">
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (5).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (6).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (7).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (8).jpg" alt=""></div>
+                </div>
+                <div class="feed feed-mention">
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (9).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (10).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (11).jpg" alt=""></div>
+                    <div class="feedbox"> <img src="imgs/feeds/galaxy/feed (12).jpg" alt=""></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <nav class="navigation-bar">
+        <input type="radio" name="navigation" id="navigation-home">
+        <input type="radio" name="navigation" id="navigation-search">
+        <input type="radio" name="navigation" id="navigation-menu">
+        <input type="radio" name="navigation" id="navigation-account" checked>
+        <ul>
+            <li>
+                <label for="navigation-home"><span class="material-symbols-outlined label-navigation-home">home</span></label>
+            </li>
+            <li>
+                <label for="navigation-search"><span class="material-symbols-outlined label-navigation-search">search</span></label>
+            </li>
+            <li>
+                <label for="navigation-menu"><span class="material-symbols-outlined label-navigation-menu">menu</span></label>
+            </li>
+            <li>
+                <label for="navigation-account"><span class="material-symbols-outlined label-navigation-account">account_circle</span></label>
+            </li>
+        </ul>
+    </nav>
+
+    <script src="scripts.js" defer></script>
+</body>
+
+</html>
